@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ReservaFácil">
+  <rect width="512" height="512" rx="112" fill="#00652c"/>
+  <rect x="116" y="136" width="280" height="240" rx="28" fill="#ffffff" opacity="0.14"/>
+  <path d="M164 188h184a16 16 0 0 1 16 16v148a20 20 0 0 1-20 20H168a20 20 0 0 1-20-20V204a16 16 0 0 1 16-16z" fill="#ffffff"/>
+  <path d="M196 188v-20a60 60 0 0 1 120 0v20" fill="none" stroke="#95f8a7" stroke-width="24" stroke-linecap="round"/>
+  <path d="M214 280l28 28 58-58" fill="none" stroke="#00652c" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

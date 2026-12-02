@@ -1,0 +1,20 @@
+{
+  "name": "ReservaFácil — Gestão de Reservas",
+  "short_name": "ReservaFácil",
+  "description": "App móvel para registro de reservas, separação em prateleira e retirada rápida no balcão.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf8fc",
+  "theme_color": "#00652c",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

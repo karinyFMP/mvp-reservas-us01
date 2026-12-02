@@ -1,0 +1,6 @@
+{
+  "name": "ReservaFácil",
+  "description": "Painel ágil de gestão de reservas de loja, separação em prateleira com etiqueta e retirada rápida no balcão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
